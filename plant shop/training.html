@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultural Hub | Farmers’ Resources & Training</title>
+
+      <link rel="icon" type="image/x-icon" href="img/fev icon.png">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-green-50 text-gray-800">
+
+    <!-- ================= HEADER ================= -->
+    <header class="bg-white shadow sticky top-0 z-50">
+        <nav class="container mx-auto flex justify-between items-center p-4">
+            <h1 class="text-2xl font-bold text-green-700">Agricultural Hub</h1>
+
+            <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+
+            <ul id="menu" class="hidden md:flex space-x-6 text-lg font-medium">
+                <li><a href="index.html" class="hover:text-green-600">Home</a></li>
+                <li><a href="about.html" class="hover:text-green-600">About</a></li>
+                <li><a href="products.html" class="hover:text-green-600">Products</a></li>
+                <li><a href="training.html" class="text-green-700">Training</a></li>
+                <li><a href="contact.html" class="hover:text-green-600">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= PAGE BANNER ================= -->
+    <section class="relative">
+        <img src="Asset/Agricultural Hub resources.jpg"
+            class="w-full h-[50vh] object-cover brightness-75" alt="Resources Banner">
+        <div class="absolute inset-0 flex justify-center items-center">
+            <h2 class="text-4xl md:text-5xl text-white font-bold drop-shadow-lg">Farmers’ Resources</h2>
+        </div>
+    </section>
+
+    <!-- ================= FARMING TUTORIALS ================= -->
+    <section class="container mx-auto py-16">
+        <h2 class="text-3xl font-semibold text-center mb-10">Farming Tutorials</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold text-green-700 mb-4">Crop Rotation Techniques</h3>
+                <iframe class="w-full h-48 rounded" src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                    title="Crop Rotation" allowfullscreen></iframe>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold text-green-700 mb-4">Organic Fertilizer Preparation</h3>
+                <iframe class="w-full h-48 rounded" src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                    title="Organic Fertilizer" allowfullscreen></iframe>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold text-green-700 mb-4">Water Management</h3>
+                <iframe class="w-full h-48 rounded" src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                    title="Water Management" allowfullscreen></iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= DOWNLOADABLE GUIDES ================= -->
+    <section class="bg-green-100 py-16 text-center">
+        <h2 class="text-3xl font-semibold mb-6">Downloadable Guides & PDFs</h2>
+
+        <div class="flex flex-col md:flex-row justify-center gap-6">
+            <a href="#" class="bg-white p-6 rounded-lg shadow w-64 hover:bg-green-50 transition">
+                <h3 class="text-xl font-semibold text-green-700">Pest Management Guide</h3>
+                <p class="mt-2">PDF - 12 Pages</p>
+            </a>
+
+            <a href="#" class="bg-white p-6 rounded-lg shadow w-64 hover:bg-green-50 transition">
+                <h3 class="text-xl font-semibold text-green-700">Soil Health Manual</h3>
+                <p class="mt-2">PDF - 20 Pages</p>
+            </a>
+
+            <a href="#" class="bg-white p-6 rounded-lg shadow w-64 hover:bg-green-50 transition">
+                <h3 class="text-xl font-semibold text-green-700">Irrigation Techniques</h3>
+                <p class="mt-2">PDF - 15 Pages</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- ================= WORKSHOP / TRAINING CALENDAR ================= -->
+    <section class="container mx-auto py-16">
+        <h2 class="text-3xl font-semibold text-center mb-10">Workshop & Training Calendar</h2>
+
+        <div class="bg-white p-6 rounded-lg shadow">
+            <ul class="list-disc list-inside space-y-2">
+                <li><strong>Jan 15:</strong> Soil Testing Workshop</li>
+                <li><strong>Feb 20:</strong> Organic Farming Seminar</li>
+                <li><strong>Mar 10:</strong> Pest Management Training</li>
+                <li><strong>Apr 05:</strong> Irrigation & Water Management</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ================= PEST & DISEASE MANAGEMENT ================= -->
+    <section class="bg-green-100 py-16 text-center">
+        <h2 class="text-3xl font-semibold mb-6">Pest & Disease Management</h2>
+        <p class="max-w-3xl mx-auto">
+            Learn how to identify and manage common pests and crop diseases. Our expert guides provide
+            step-by-step instructions for safe and eco-friendly solutions.
+        </p>
+    </section>
+
+    <!-- ================= WEATHER ADVISORY ================= -->
+    <section class="container mx-auto py-16">
+        <h2 class="text-3xl font-semibold text-center mb-10">Weather & Climate Advisory</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold text-green-700">Rainfall Alerts</h3>
+                <p class="mt-2">Receive timely notifications for rainfall and irrigation planning.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold text-green-700">Temperature Warnings</h3>
+                <p class="mt-2">Protect your crops from extreme heat or cold.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold text-green-700">Seasonal Forecast</h3>
+                <p class="mt-2">Plan planting and harvesting based on expert weather predictions.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= CONTACT AGRICULTURAL EXPERTS ================= -->
+    <section class="bg-green-700 text-white py-16 text-center">
+        <h2 class="text-3xl font-semibold mb-6">Contact Our Experts</h2>
+
+        <p class="mb-4">Reach out to our agronomists for personalized advice:</p>
+        <p>John Mwangi – Chief Agronomist: <a href="mailto:john@agriconnecthub.com"
+                class="underline">john@agriconnecthub.com</a></p>
+        <p>Sarah Omondi – Operations Manager: <a href="mailto:sarah@agriconnecthub.com"
+                class="underline">sarah@agriconnecthub.com</a></p>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-green-800 text-white py-6 text-center">
+        <p>© 2025 AgriConnect Hub — All Rights Reserved.</p>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById("menu-btn");
+        const menu = document.getElementById("menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    </script>
+
+</body>
+
+</html>

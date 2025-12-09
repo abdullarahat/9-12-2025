@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultural Hub| Products & Services</title>
+
+      <link rel="icon" type="image/x-icon" href="img/fev icon.png">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-green-50 text-gray-800">
+
+    <!-- ================= HEADER ================= -->
+    <header class="bg-white shadow sticky top-0 z-50">
+        <nav class="container mx-auto flex justify-between items-center p-4">
+            <h1 class="text-2xl font-bold text-green-700">Agricultural Hub</h1>
+
+            <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+
+            <ul id="menu" class="hidden md:flex space-x-6 text-lg font-medium">
+                <li><a href="index.html" class="hover:text-green-600">Home</a></li>
+                <li><a href="about.html" class="hover:text-green-600">About</a></li>
+                <li><a href="products.html" class="text-green-700">Products</a></li>
+                <li><a href="training.html" class="hover:text-green-600">Resources</a></li>
+                <li><a href="contact.html" class="hover:text-green-600">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= PAGE BANNER ================= -->
+    <section class="relative">
+        <img src="Asset/Agricultural Hub product.jpg"
+            class="w-full h-[50vh] object-cover brightness-75">
+        <div class="absolute inset-0 flex justify-center items-center">
+            <h2 class="text-4xl md:text-5xl text-white font-bold drop-shadow-lg">Products & Services</h2>
+        </div>
+    </section>
+
+    <!-- ================= PRODUCT LIST ================= -->
+    <section class="container mx-auto py-16">
+        <h2 class="text-3xl font-semibold text-center mb-10">Our Agricultural Products</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <img src="https://via.placeholder.com/300x200" class="rounded-lg mb-4" alt="Seeds">
+                <h3 class="text-xl font-semibold text-green-700">Hybrid Seeds</h3>
+                <p class="mt-2">High-germination seeds suitable for various climates.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <img src="https://via.placeholder.com/300x200" class="rounded-lg mb-4" alt="Fertilizer">
+                <h3 class="text-xl font-semibold text-green-700">Organic Fertilizers</h3>
+                <p class="mt-2">Eco-friendly fertilizers for sustainable farming.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <img src="https://via.placeholder.com/300x200" class="rounded-lg mb-4" alt="Tools">
+                <h3 class="text-xl font-semibold text-green-700">Farming Tools</h3>
+                <p class="mt-2">Essential tools for planting, weeding, and harvesting.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="bg-green-100 py-16">
+        <h2 class="text-3xl font-semibold text-center mb-10">Our Services</h2>
+
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-4">
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold text-green-700">Soil Testing</h3>
+                <p class="mt-2">Professional soil testing to enhance crop yield.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold text-green-700">Crop Advisory</h3>
+                <p class="mt-2">Expert advice on planting, pests, and harvesting.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-semibold text-green-700">Farm Equipment Rentals</h3>
+                <p class="mt-2">Access to tractors, sprayers, and other tools.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= PRICING TABLE ================= -->
+    <section class="container mx-auto py-16">
+        <h2 class="text-3xl font-semibold text-center mb-10">Pricing Overview</h2>
+
+        <div class="overflow-x-auto">
+            <table class="min-w-full bg-white rounded-lg shadow text-left">
+                <thead class="bg-green-700 text-white">
+                    <tr>
+                        <th class="px-6 py-3">Product / Service</th>
+                        <th class="px-6 py-3">Category</th>
+                        <th class="px-6 py-3">Price</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr class="border-b">
+                        <td class="px-6 py-3">Hybrid Maize Seeds</td>
+                        <td class="px-6 py-3">Seeds</td>
+                        <td class="px-6 py-3">Ksh 250 / pack</td>
+                    </tr>
+                    <tr class="border-b">
+                        <td class="px-6 py-3">Soil Testing</td>
+                        <td class="px-6 py-3">Service</td>
+                        <td class="px-6 py-3">Ksh 1,200</td>
+                    </tr>
+                    <tr>
+                        <td class="px-6 py-3">Organic Fertilizer</td>
+                        <td class="px-6 py-3">Fertilizer</td>
+                        <td class="px-6 py-3">Ksh 950 / bag</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+    </section>
+
+    <!-- ================= SEASONAL CALENDAR ================= -->
+    <section class="bg-green-100 py-16 text-center">
+        <h2 class="text-3xl font-semibold mb-10">Seasonal Planting Calendar</h2>
+
+        <img src="https://via.placeholder.com/1200x400?text=Seasonal+Calendar"
+            class="mx-auto rounded-lg shadow" alt="Calendar">
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="container mx-auto py-16">
+        <h2 class="text-3xl font-semibold text-center mb-10">What Our Farmers Say</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                ⭐⭐⭐⭐⭐
+                <p class="mt-2">“Their hybrid seeds doubled my harvest!”</p>
+                <h4 class="mt-3 font-semibold text-green-700">– Peter K.</h4>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                ⭐⭐⭐⭐⭐
+                <p class="mt-2">“Very professional crop advisory team.”</p>
+                <h4 class="mt-3 font-semibold text-green-700">– Janet M.</h4>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                ⭐⭐⭐⭐⭐
+                <p class="mt-2">“I always rent tools from them—affordable and reliable.”</p>
+                <h4 class="mt-3 font-semibold text-green-700">– Brian O.</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= DELIVERY INFO ================= -->
+    <section class="bg-green-700 text-white py-16 text-center">
+        <h2 class="text-3xl font-semibold mb-4">Delivery & Supply Chain</h2>
+        <p class="max-w-3xl mx-auto">
+            We deliver seeds, fertilizers, and tools to major regions across the country.
+            Farmers can also track their orders via SMS alerts and email notifications.
+        </p>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-green-800 text-white py-6 text-center">
+        <p>© 2025 AgriConnect Hub — All Rights Reserved.</p>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById("menu-btn");
+        const menu = document.getElementById("menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    </script>
+
+</body>
+
+</html>
